@@ -7,23 +7,23 @@ This project focuses on the functional verification of three synchronous FIFO im
 The verification environment uses a reference queue (scoreboard) to maintain the expected sequence of data and compare it against the actual FIFO output.
 
 ## Verification Features
-Reusable SystemVerilog verification environment.
+-Reusable SystemVerilog verification environment.
 
-Reference queue for expected-data checking.
+-Reference queue for expected-data checking.
 
-Directed and randomized testing.
+-Directed and randomized testing.
 
-FIFO reset verification.
+-FIFO reset verification.
 
-Data integrity and ordering verification.
+-Data integrity and ordering verification.
 
-Read-after-write testing.
+-Read-after-write testing.
 
-Empty and full condition handling.
+-Empty and full condition handling.
 
-Parameterized FIFO depth and data width.
+-Parameterized FIFO depth and data width.
 
-Multiple FIFO implementations tested
+-Multiple FIFO implementations tested
 
 ## Objectives
 
