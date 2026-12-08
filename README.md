@@ -25,6 +25,22 @@ Parameterized FIFO depth and data width.
 
 Multiple FIFO implementations tested
 
+## Objectives
+
+Develop a reusable SystemVerilog-based FIFO verification environment.
+
+Verify FIFO reset and initialization behavior.
+
+Check correct data storage and retrieval.
+
+Verify First-In-First-Out ordering.
+
+Implement directed and randomized test cases.
+
+Test different FIFO depth and data-width configurations.
+
+Identify functional discrepancies between FIFO implementations.
+
 ## Test Cases
 
 The following test cases were implemented:
